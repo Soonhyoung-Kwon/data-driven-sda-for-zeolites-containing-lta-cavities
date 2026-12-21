@@ -49,9 +49,32 @@ pip install uv
 uv sync
 ```
 
+'uv sync' sets up Python 3.10 with the package versions recorded in 'uv.lock'.
+Scripts and notebooks then run in this environment through 'uv run', for example,
+'uv run python Synthesis_maps/fig_s20_synthesis_space.py' or 'uv run jupyter lab'.
+
 If you would like to reproduce the SHAP analysis, please see the installation instructions in the original `ZeoSyn` repository [here](https://github.com/eltonpan/zeosyn_dataset/tree/master) to install its dependencies.
 
-## 3) Preprint Information
+
+## 3) Synthesis maps (Fig. 4 and Supplementary Fig. S20)
+
+The code in 'Synthesis_maps/' draws the synthesis maps in the form of ternary diagram.
+
+- 'ternary_synthesis_maps.ipynb' draws the ternary maps of Fig. 4 (panels a, d, g, and j). When the code runs, it asks for the spreadsheet of synthesis results and saves the maps in 'ternary_out/' next to the notebook.
+- 'fig_s20_synthesis_space.py' draws Supplementary Fig. S20 from the LTA and UFI synthesis campaign results of Supplementary Table S8, which are given in 'Synthesis_maps/data/table_s8_lta_ufi.csv'.
+
+To implement the Fig. S20 script from the repository folder;
+
+```bash
+python Synthesis_maps/fig_s20_synthesis_space.py
+```
+
+The script saves the figure as 'Synthesis_maps/FigS20_synthesis_space.png' and '.pdf'. It also prints the leave-one-composition-out balanced accuracy of the logistic regression that draws the shaded regions.
+This check takes about 2 minutes on two CPU cores, and '--skip-heldout' skips this step. '--data' and '--out' set another input table and output path.
+
+
+
+## 4) Preprint Information
 
 The preprint of this paper is available at (https://doi.org/10.26434/chemrxiv-2025-d7qzq).
 
