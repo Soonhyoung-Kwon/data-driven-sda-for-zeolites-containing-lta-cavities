@@ -63,7 +63,7 @@ The code in `Synthesis_maps/` draws the synthesis maps as ternary diagrams.
 - `ternary_synthesis_maps.ipynb` draws the ternary maps of Fig. 4 (panels a, d, g, and j). When the code runs, it asks for the spreadsheet of synthesis results and saves the maps in `ternary_out/` next to the notebook.
 - `fig_s20_synthesis_space.py` draws Supplementary Fig. S20 from the LTA and UFI synthesis campaign results of Supplementary Table S8, which are given in `Synthesis_maps/data/table_s8_lta_ufi.csv`.
 
-Run the Fig. S20 script from the repository folder;
+Run the Fig. S20 script from the repository folder:
 
 ```bash
 python Synthesis_maps/fig_s20_synthesis_space.py
